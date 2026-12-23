@@ -95,7 +95,7 @@ function generarPDF(w1, w2, devolver) {
 
   function pie() {
     doc.setFont('helvetica', 'normal').setFontSize(7.5).setTextColor(...GRIS);
-    doc.text('Sale del plan de Alexia Macher · protocolo.papelito.online', MARGEN, PIE + 6);
+    doc.text('Sale del plan de Alexia Macher · protocolo.minifin.online', MARGEN, PIE + 6);
     doc.text(String(pagina), ANCHO - MARGEN, PIE + 6, { align: 'right' });
   }
 

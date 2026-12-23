@@ -297,7 +297,7 @@ function generarInforme(devolver) {
   // ---- Pie
   doc.setFont('helvetica', 'normal').setFontSize(7.5).setTextColor(...GRIS);
   doc.text('Sale de lo que Vinz marcó en su tablero. Los días sin registro quedan fuera del cálculo. La semana con · sigue en curso.', M, PIE + 6);
-  doc.text('protocolo.papelito.online', ANCHO - M, PIE + 6, { align: 'right' });
+  doc.text('protocolo.minifin.online', ANCHO - M, PIE + 6, { align: 'right' });
 
   const nombre = `Informe consulta ${R.hasta}.pdf`;
   if (devolver) return { nombre, resumen: R, datos: doc.output('datauristring') };

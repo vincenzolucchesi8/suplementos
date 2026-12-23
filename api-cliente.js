@@ -8,10 +8,10 @@
    se pierde en la mudanza. */
 const API = '/api';
 
-// La casa del tablero es protocolo.papelito.online. La direccion vieja de
+// La casa del tablero es protocolo.minifin.online. La direccion vieja de
 // GitHub Pages sigue viva pero sin API, asi que manda a la nueva.
 if(location.hostname.endsWith('github.io')){
-  location.replace('https://protocolo.papelito.online/' + location.hash);
+  location.replace('https://protocolo.minifin.online/' + location.hash);
 }
 
 /* Clave del tablero. Llega una vez por el enlace y queda guardada.
