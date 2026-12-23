@@ -209,8 +209,6 @@ h2,.card-h h2{font-size:var(--t1);font-weight:700;letter-spacing:-.6px;margin-bo
 .ins-txt span b{color:#fff;font-weight:700}
 .ins-share{width:13px;height:13px;stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;
   vertical-align:-2px;margin:0 1px}
-.mud-ir{margin-top:12px;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#fff;color:var(--tinta);
-  font:inherit;font-size:var(--t4);font-weight:700}
 .ins-x{position:relative;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.12);flex-shrink:0;
   display:flex;align-items:center;justify-content:center}
 .ins-x::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px}

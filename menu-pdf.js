@@ -43,8 +43,8 @@ function generarMenuPDF(desde, hasta, devolver) {
 
   function pie() {
     doc.setFont('helvetica', 'normal').setFontSize(7.5).setTextColor(...GRIS);
-    doc.text('Cambia en protocolo.cabeza.dev y este papel deja de valer.', M, PIE + 5);
-    doc.text('protocolo.cabeza.dev', ANCHO - M, PIE + 5, { align: 'right' });
+    doc.text('Cambia en protocolo.papelito.online y este papel deja de valer.', M, PIE + 5);
+    doc.text('protocolo.papelito.online', ANCHO - M, PIE + 5, { align: 'right' });
   }
 
   /* Una comida: la inicial en el margen y el plato al lado. La inicial hace de
